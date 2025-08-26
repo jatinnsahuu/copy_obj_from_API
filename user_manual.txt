@@ -1,0 +1,7 @@
+In this file you will learn about how to use script of this project, you have a working project, you just have to follow the guildlines to make it start working.
+
+Among all the files, open copyobjects.py file, after opening it you are ready with all the logics and all the other necessary statements, you just need to run this file.
+You can run this copyobjects.py file by clicking on the run icon at the top-right corner of your screen, it will ask you to wait for 2mins.
+You will see a "All objects copied successfully!!!" message on your terminal when all of the objects are copied and that's where the 50% task is done.
+After that it will ask you "Do you want to undo this operation?(Y/N)", you have to enter Y if you want to delete all the objects which you just created, knowingly or unknowingly!!
+You can also enter Y or any other letter if you don't want to delete anything and want to terminate the runing program.
